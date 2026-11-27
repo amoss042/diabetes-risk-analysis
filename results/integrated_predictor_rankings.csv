@@ -1,0 +1,22 @@
+Predictor,Pearson Correlation,Logistic Regression,Decision Tree,Random Forest,Decision Tree - Tuned,Random Forest - Tuned,Decision Tree Family,Random Forest Family,Average Rank
+High Blood Pressure,2.0,3.0,1.0,2.0,1.0,2.0,1.0,2.0,2.0
+General Health,1.0,4.0,2.0,1.0,2.0,1.0,2.0,1.0,2.0
+BMI,4.0,7.0,3.0,3.0,3.0,3.0,3.0,3.0,4.25
+High Cholesterol,5.0,6.0,5.0,4.0,6.0,4.0,5.5,4.0,5.125
+Age,6.0,5.0,6.0,5.0,5.0,5.0,5.5,5.0,5.375
+Difficulty Walking,3.0,13.0,4.0,6.0,4.0,6.0,4.0,6.0,6.5
+Heart Disease or Attack,7.0,9.0,7.0,8.0,7.0,9.0,7.0,8.5,7.875
+Income,9.0,12.0,8.0,7.0,8.0,7.0,8.0,7.0,9.0
+Education,10.0,10.0,12.0,10.0,10.0,10.0,11.0,10.0,10.25
+Heavy Alcohol Consumption,16.0,2.0,10.0,14.0,13.0,16.0,11.5,15.0,11.125
+Physical Health Days,8.0,19.0,13.0,9.0,11.0,8.0,12.0,8.5,11.875
+Cholesterol Check,14.0,1.0,17.0,15.0,17.0,17.0,17.0,16.0,12.0
+Mental Health Days,13.0,18.0,9.0,11.0,9.0,11.0,9.0,11.0,12.75
+Sex,20.0,8.0,11.0,13.0,12.0,13.0,11.5,13.0,13.125
+Physical Activity,11.0,15.0,15.0,12.0,16.0,12.0,15.5,12.0,13.375
+Stroke,12.0,11.0,19.0,16.0,19.0,19.0,19.0,17.5,14.875
+Smoking,15.0,20.0,14.0,17.0,14.0,14.0,14.0,15.5,16.125
+Fruit Consumption,18.0,16.0,16.0,18.0,15.0,15.0,15.5,16.5,16.5
+Vegetable Consumption,17.0,21.0,18.0,19.0,18.0,18.0,18.0,18.5,18.625
+Healthcare Access,21.0,14.0,20.0,21.0,20.0,21.0,20.0,21.0,19.0
+Healthcare Cost Barrier,19.0,17.0,21.0,20.0,21.0,20.0,21.0,20.0,19.25
